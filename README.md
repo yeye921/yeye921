@@ -1,8 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=F1E1A6&height=250&section=header&text=Yewon%20Kim&fontSize=50&fontAlignY=35&fontAlign=50&fontColor=ffffff&animation=fadeIn&desc=Frontend-Developer&descSize=20&descAlignY=50)
 <!-- <h1 align="center">Hi 👋, I'm Yewom Kim, a Frontend Developer</h1> -->
 
-- 👨‍💻 All of my projects are available at [https://breezy-wizard-eba.notion.site/f64c9b5e145846f5a9086009b6f082b7?pvs=4](https://breezy-wizard-eba.notion.site/f64c9b5e145846f5a9086009b6f082b7?pvs=4)
-
 - 📫 How to reach me **yewon921.dev@gmail.com**
 <br/>
 
